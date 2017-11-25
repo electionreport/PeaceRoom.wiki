@@ -15,7 +15,7 @@ For any projects that we include the code of, their respective licenses, mention
 
 ## APIs
 1. [HuffingtonPost Polster](https://opensource.com/government/12/7/huffpost-releases-pollster-open-source-api)
-2. [Election MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
+2. [MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
 
 ## Other Election Reporting Dashboards
 1. [Republican Election Dashboard](https://sourceforge.net/projects/electdashboard/)
