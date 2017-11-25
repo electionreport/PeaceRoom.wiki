@@ -4,6 +4,8 @@ For any projects that we include the code of, their respective licenses, mention
 
 ## Election Related Open Source Projects
 1. [OpenElections](https://github.com/openelections)
+2. [Open Source Election Foundation](http://www.osetfoundation.org/)
+3. [TrustTheVote.org](https://trustthevote.org/)
 
 ## Dashboard Tools
 1. [Dashbuilder](http://dashbuilder.org/)
