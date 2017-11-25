@@ -12,8 +12,8 @@ Elections can be for anything:
 
 There are two parts to the system:
 
-1. The reporting portion which is a responsive, mobile friendly mini-survey
-2. The WarRoom where the results are displayed
+1. The [reporter app](https://github.com/electionreport/warroom/wiki/Reporter-Goals) which is a responsive, mobile friendly mini-survey
+2. The [WarRoom Dashboard](https://github.com/electionreport/warroom/wiki/WarRoom-Dashboard-Goals) where the results are displayed
 
 # Community
 We hope this project will attract academics, reporters, the gnereal public and others who will contribute in these and other areas:
