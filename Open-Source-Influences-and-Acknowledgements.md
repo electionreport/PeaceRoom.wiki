@@ -14,7 +14,7 @@ For any projects that we include the code of, their respective licenses, mention
 4. [Grafna](https://grafana.com/)
 
 ## APIs
-1. [FuffingtonPost Polster](https://opensource.com/government/12/7/huffpost-releases-pollster-open-source-api)
+1. [HuffingtonPost Polster](https://opensource.com/government/12/7/huffpost-releases-pollster-open-source-api)
 2. [Election MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
 
 ## Other Election Reporting Dashboards
