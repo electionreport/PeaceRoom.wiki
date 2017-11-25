@@ -27,3 +27,6 @@ For any projects that we include the code of, their respective licenses, mention
 
 ## White Papers
 * [Open Elections](https://blog.openelections.net/)
+
+## Technical Articles
+* [VueJS, NodeJS and Realtime Data](https://coligo.io/real-time-analytics-with-nodejs-socketio-vuejs/)
