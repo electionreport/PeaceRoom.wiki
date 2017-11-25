@@ -9,8 +9,8 @@ For any projects that we include the code of, their respective licenses, mention
 4. [Grafna](https://grafana.com/)
 
 *APIs*
-[FuffingtonPost Polster](https://opensource.com/government/12/7/huffpost-releases-pollster-open-source-api)
-[Election MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
+1. [FuffingtonPost Polster](https://opensource.com/government/12/7/huffpost-releases-pollster-open-source-api)
+2. [Election MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
 
 *Other Election Reporting Dashboards*
 1. [Republican Election Dashboard](https://sourceforge.net/projects/electdashboard/)
@@ -21,4 +21,4 @@ For any projects that we include the code of, their respective licenses, mention
 [ushahidi](https://www.ushahidi.com/)
 
 *White Papers*
-[](https://blog.openelections.net/)
+[Open Elections](https://blog.openelections.net/)
