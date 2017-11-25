@@ -18,9 +18,9 @@ For any projects that we include the code of, their respective licenses, mention
 2. [MinnPosts Election Night API](http://code.minnpost.com/election-night-api/)
 
 ## Other Election Reporting Dashboards
-1. [Republican Election Dashboard](https://sourceforge.net/projects/electdashboard/)
-2. [Google 2016 Visualisation Demo](https://cloud.google.com/election-2016/)
-3. [Montreal Municipal Election Dashboard](http://nicolas.kruchten.com/content/2013/12/near-real-time-election-results-dashboard/)
+1. [Google 2016 Visualisation Demo](https://cloud.google.com/election-2016/)
+2. [Montreal Municipal Election Dashboard](http://nicolas.kruchten.com/content/2013/12/near-real-time-election-results-dashboard/)
+3. [Republican Election Dashboard](https://sourceforge.net/projects/electdashboard/)
 
 ## Realtime Social Media Aggregators
 * [ushahidi](https://www.ushahidi.com/)
